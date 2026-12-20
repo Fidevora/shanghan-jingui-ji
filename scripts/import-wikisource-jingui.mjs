@@ -40,7 +40,7 @@ async function fetchRevision(page) {
   let lastError;
   for (let attempt = 1; attempt <= 3; attempt += 1) {
     try {
-      response = await fetch(url, { headers: { "user-agent": "shanghan-jingui-ji/0.5 (source import; GitHub happywa147/shanghan-jingui-ji)" } });
+      response = await fetch(url, { headers: { "user-agent": "shanghan-jingui-ji/0.5 (source import; GitHub Fidevora/shanghan-jingui-ji)" } });
       break;
     } catch (error) {
       lastError = error;
